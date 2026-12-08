@@ -284,6 +284,7 @@ collections:
           - { label: 'Diseño y curaduría · modalidad 2: texto', name: 'diseno_sin_text', widget: 'text' }
           - { label: 'Diseño y curaduría · cierre', name: 'diseno_cierre', widget: 'text' }
           - { label: 'Diseño y curaduría · botón', name: 'diseno_cta', widget: 'string' }
+          - { label: 'Diseño y curaduría · nota bajo el botón', name: 'diseno_cta_nota', widget: 'string' }
       - name: 'texts_en'
         label: 'Todos los textos — English'
         file: 'messages/en.json'
@@ -467,6 +468,7 @@ collections:
           - { label: 'Diseño y curaduría · modalidad 2: texto', name: 'diseno_sin_text', widget: 'text' }
           - { label: 'Diseño y curaduría · cierre', name: 'diseno_cierre', widget: 'text' }
           - { label: 'Diseño y curaduría · botón', name: 'diseno_cta', widget: 'string' }
+          - { label: 'Diseño y curaduría · nota bajo el botón', name: 'diseno_cta_nota', widget: 'string' }
   - name: 'regalo'
     label: 'Popup y página de regalo / Gift popup & page'
     files:
