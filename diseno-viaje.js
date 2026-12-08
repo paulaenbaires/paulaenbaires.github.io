@@ -15,7 +15,8 @@
 
   var FOTO = '/images/diseno/buda-canal.jpg';
   var WA = 'https://wa.me/5491125907691';
-  var ENDPOINT = 'https://formsubmit.co/ajax/info@tailandiaentusmanos.com';
+  var ENDPOINT = 'https://api.web3forms.com/submit';
+  var WEB3FORMS_KEY = 'f5d1e2ad-655e-45a7-8253-63a3187a72c5';
 
   var ES = {
     pop_titulo: 'Diseñá tu viaje a tu manera',
@@ -90,8 +91,8 @@
     '#dv-overlay .dv-card{position:relative;background:#fbf3e2;border:2px solid #a67c2e;outline:1px solid #c9a44a;outline-offset:5px;border-radius:10px;max-width:940px;width:100%;max-height:94vh;max-height:94dvh;overflow:hidden;display:grid;grid-template-columns:44% 56%;box-shadow:0 30px 80px rgba(0,0,0,.5);color:#2b2320}',
     '#dv-overlay .dv-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:none;background:#571c26;color:#fbf3e2;font-size:18px;line-height:1;cursor:pointer;z-index:3;font-family:inherit}',
     '#dv-overlay .dv-x:hover{background:#b4502e}',
-    '#dv-overlay .dv-foto{position:relative;background-size:cover;background-position:38% 30%;min-height:420px;display:flex;align-items:flex-end}',
-    '#dv-overlay .dv-frase{margin:0;padding:22px 24px;font-family:"Playfair Display",serif;font-style:italic;font-weight:600;font-size:1.35rem;line-height:1.35;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.65)}',
+    '#dv-overlay .dv-foto{position:relative;background-size:cover;background-position:38% 22%;min-height:420px;display:flex;align-items:flex-end;overflow:hidden}','#dv-overlay .dv-foto::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(24,12,10,.85) 0%,rgba(24,12,10,.45) 42%,rgba(24,12,10,0) 68%)}',
+    '#dv-overlay .dv-frase{position:relative;z-index:1;margin:0;padding:22px 24px;font-family:"Playfair Display",serif;font-style:italic;font-weight:600;font-size:1.35rem;line-height:1.35;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.65)}',
     '#dv-overlay .dv-panel{padding:34px 34px 26px;overflow-y:auto}',
     '#dv-overlay .dv-stars{text-align:center;color:#c9a44a;font-size:1.05rem;letter-spacing:.55em;margin-bottom:10px}',
     '#dv-overlay h3{font-family:"Playfair Display",serif;font-weight:800;color:#571c26;font-size:1.65rem;line-height:1.2;margin:0 0 10px;text-align:center}',
@@ -116,9 +117,12 @@
     '#dv-overlay .dv-wa{display:inline-block;margin-top:16px;background:#b4502e;color:#fbf3e2;text-decoration:none;font-weight:700;font-size:.9rem;padding:12px 22px;border-radius:8px}',
     '@media (max-width:760px){',
     '#dv-overlay .dv-card{grid-template-columns:1fr;max-height:92vh;max-height:92dvh;overflow-y:auto}',
-    '#dv-overlay .dv-foto{min-height:180px;max-height:220px}',
-    '#dv-overlay .dv-frase{font-size:1.05rem;padding:14px 18px}',
-    '#dv-overlay .dv-panel{padding:24px 20px 20px}}'
+    '#dv-overlay .dv-foto{min-height:200px;max-height:240px;background-position:50% 18%}',
+    '#dv-overlay .dv-frase{font-size:1.02rem;padding:26px 18px 14px;width:100%;box-sizing:border-box}',
+    '#dv-overlay .dv-panel{padding:24px 20px 20px}}',
+    '@media (min-width:761px) and (max-height:760px){',
+    '#dv-overlay .dv-frase{font-size:1.05rem;padding:14px 18px;width:100%;box-sizing:border-box}',
+    '#dv-overlay .dv-foto{min-height:0}}'
   ].join('\n');
 
   var styleEl = null;
@@ -214,14 +218,14 @@
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          _subject: 'Diseñá tu viaje — nuevo pedido de ' + nombre,
+          access_key: WEB3FORMS_KEY,
+          subject: 'Diseñá tu viaje — nuevo pedido de ' + nombre,
+          from_name: 'Web Tailandia en tus manos',
           experiencias: elegidas.join(', ') || '(ninguna marcada)',
           mes_y_anio: form.mes.value.trim() || '(sin indicar)',
           personas: form.personas.value.trim() || '(sin indicar)',
           nombre: nombre,
           correo: correo,
-          _captcha: 'false',
-          _template: 'table'
         })
       })
         .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('http ' + r.status)); })
