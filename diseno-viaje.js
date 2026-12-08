@@ -222,7 +222,7 @@
           subject: 'Diseñá tu viaje — nuevo pedido de ' + nombre,
           from_name: 'Web Tailandia en tus manos',
           experiencias: elegidas.join(', ') || '(ninguna marcada)',
-          mes_y_anio: form.mes.value.trim() || '(sin indicar)',
+          'Mes y año': form.mes.value.trim() || '(sin indicar)',
           personas: form.personas.value.trim() || '(sin indicar)',
           nombre: nombre,
           correo: correo,
