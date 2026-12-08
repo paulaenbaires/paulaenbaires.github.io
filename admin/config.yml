@@ -278,6 +278,8 @@ collections:
           - { label: 'Diseño y curaduría · párrafo de apertura', name: 'diseno_intro', widget: 'text' }
           - { label: 'Diseño y curaduría · modalidad 1: título', name: 'diseno_con_title', widget: 'string' }
           - { label: 'Diseño y curaduría · modalidad 1: texto', name: 'diseno_con_text', widget: 'text' }
+          - { label: 'Diseño y curaduría · modalidad 1: texto alternativo de la foto', name: 'diseno_con_img_alt', widget: 'string' }
+          - { label: 'Diseño y curaduría · modalidad 2: texto alternativo de la foto', name: 'diseno_sin_img_alt', widget: 'string' }
           - { label: 'Diseño y curaduría · modalidad 2: título', name: 'diseno_sin_title', widget: 'string' }
           - { label: 'Diseño y curaduría · modalidad 2: texto', name: 'diseno_sin_text', widget: 'text' }
           - { label: 'Diseño y curaduría · cierre', name: 'diseno_cierre', widget: 'text' }
@@ -459,6 +461,8 @@ collections:
           - { label: 'Diseño y curaduría · párrafo de apertura', name: 'diseno_intro', widget: 'text' }
           - { label: 'Diseño y curaduría · modalidad 1: título', name: 'diseno_con_title', widget: 'string' }
           - { label: 'Diseño y curaduría · modalidad 1: texto', name: 'diseno_con_text', widget: 'text' }
+          - { label: 'Diseño y curaduría · modalidad 1: texto alternativo de la foto', name: 'diseno_con_img_alt', widget: 'string' }
+          - { label: 'Diseño y curaduría · modalidad 2: texto alternativo de la foto', name: 'diseno_sin_img_alt', widget: 'string' }
           - { label: 'Diseño y curaduría · modalidad 2: título', name: 'diseno_sin_title', widget: 'string' }
           - { label: 'Diseño y curaduría · modalidad 2: texto', name: 'diseno_sin_text', widget: 'text' }
           - { label: 'Diseño y curaduría · cierre', name: 'diseno_cierre', widget: 'text' }
