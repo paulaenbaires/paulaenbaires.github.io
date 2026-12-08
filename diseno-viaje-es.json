@@ -1,14 +1,16 @@
 {
   "pop_titulo": "Diseñá tu viaje a tu manera",
-  "pop_sub": "Elegí las experiencias que te llaman y armamos el viaje alrededor de ellas, con mi acompañamiento en Tailandia.",
+  "pop_sub": "Elegí las experiencias que querrías vivir y armamos el viaje alrededor de ellas. Puedo acompañarte en Tailandia o prepararte todo para que viajes por tu cuenta.",
   "pop_chips": [
-    "Clase de Masaje Tailandés",
+    "Clases de Masaje Tailandés",
     "Retiro de meditación",
     "Cocina tailandesa",
     "Muay Thai",
     "Noche en una aldea del norte",
     "Templos lejos del turismo",
-    "Playas tranquilas"
+    "Playas tranquilas",
+    "Aprender el idioma tailandés",
+    "Conocer proyectos solidarios con niños y niñas"
   ],
   "pop_mes": "Mes y año",
   "pop_mes_ph": "Marzo 2027",
@@ -20,7 +22,7 @@
   "pop_correo_ph": "tucorreo@mail.com",
   "pop_boton": "Diseñar mi viaje",
   "pop_enviando": "Enviando…",
-  "pop_nota": "Te escribo personalmente para armarlo juntas/os.",
+  "pop_nota": "Te escribo personalmente para empezar a charlar sobre tu viaje.",
   "pop_frase1": "No vendemos paquetes.",
   "pop_frase2": "Armamos una experiencia a tu medida.",
   "pop_ok_titulo": "¡Listo!",

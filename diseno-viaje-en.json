@@ -1,14 +1,16 @@
 {
   "pop_titulo": "Design your trip, your way",
-  "pop_sub": "Pick the experiences that call you and we shape the trip around them, with my company in Thailand.",
+  "pop_sub": "Pick the experiences you'd like to live and we shape the trip around them. I can travel with you in Thailand or prepare everything so you can explore on your own.",
   "pop_chips": [
-    "Thai Massage class",
+    "Thai Massage classes",
     "Meditation retreat",
     "Thai cooking",
     "Muay Thai",
     "Night in a northern village",
     "Temples far from tourism",
-    "Quiet beaches"
+    "Quiet beaches",
+    "Learn the Thai language",
+    "Visit community projects with children"
   ],
   "pop_mes": "Month & year",
   "pop_mes_ph": "March 2027",
@@ -20,7 +22,7 @@
   "pop_correo_ph": "you@mail.com",
   "pop_boton": "Design my trip",
   "pop_enviando": "Sending…",
-  "pop_nota": "I'll write to you personally to shape it together.",
+  "pop_nota": "I'll write to you personally to start talking about your trip.",
   "pop_frase1": "We don't sell packages.",
   "pop_frase2": "We build an experience made for you.",
   "pop_ok_titulo": "Done!",
