@@ -247,16 +247,28 @@ collections:
           - { label: 'Experiencia Tailandia · Experiencias a elección — introducción', name: 'exp_xp_intro', widget: 'text' }
           - { label: 'Experiencia Tailandia · Experiencia 1 — nombre', name: 'exp_x1_name', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 1 — texto', name: 'exp_x1_text', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 1 — foto', name: 'exp_x1_img', widget: 'image' }
+          - { label: 'Experiencia Tailandia · Experiencia 1 — texto alternativo de la foto', name: 'exp_x1_alt', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 2 — nombre', name: 'exp_x2_name', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 2 — texto', name: 'exp_x2_text', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 2 — foto', name: 'exp_x2_img', widget: 'image' }
+          - { label: 'Experiencia Tailandia · Experiencia 2 — texto alternativo de la foto', name: 'exp_x2_alt', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 3 — nombre', name: 'exp_x3_name', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 3 — texto', name: 'exp_x3_text', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 3 — foto', name: 'exp_x3_img', widget: 'image' }
+          - { label: 'Experiencia Tailandia · Experiencia 3 — texto alternativo de la foto', name: 'exp_x3_alt', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 4 — nombre', name: 'exp_x4_name', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 4 — texto', name: 'exp_x4_text', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 4 — foto', name: 'exp_x4_img', widget: 'image' }
+          - { label: 'Experiencia Tailandia · Experiencia 4 — texto alternativo de la foto', name: 'exp_x4_alt', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 5 — nombre', name: 'exp_x5_name', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 5 — texto', name: 'exp_x5_text', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 5 — foto', name: 'exp_x5_img', widget: 'image' }
+          - { label: 'Experiencia Tailandia · Experiencia 5 — texto alternativo de la foto', name: 'exp_x5_alt', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 6 — nombre', name: 'exp_x6_name', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 6 — texto', name: 'exp_x6_text', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 6 — foto', name: 'exp_x6_img', widget: 'image' }
+          - { label: 'Experiencia Tailandia · Experiencia 6 — texto alternativo de la foto', name: 'exp_x6_alt', widget: 'string' }
           - { label: 'Experiencia Tailandia · Para tener en cuenta — título', name: 'exp_nota_title', widget: 'string' }
           - { label: 'Experiencia Tailandia · Para tener en cuenta — punto 1', name: 'exp_nota_1', widget: 'text' }
           - { label: 'Experiencia Tailandia · Para tener en cuenta — punto 2', name: 'exp_nota_2', widget: 'string' }
