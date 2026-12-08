@@ -20,7 +20,7 @@
   var ES = {
     pop_titulo: 'Diseñá tu viaje a tu manera',
     pop_sub: 'Elegí las experiencias que querrías vivir y armamos el viaje alrededor de ellas. Puedo acompañarte en Tailandia o prepararte todo para que viajes por tu cuenta.',
-    pop_chips: ['Clases de Masaje Tailandés', 'Retiro de meditación', 'Cocina tailandesa', 'Muay Thai', 'Noche en una aldea del norte', 'Templos lejos del turismo', 'Playas tranquilas', 'Aprender el idioma tailandés', 'Conocer proyectos solidarios con niños y niñas'],
+    pop_chips: ['Clases de Masaje Tailandés', 'Retiro de meditación', 'Cocina tailandesa', 'Muay Thai', 'Noche en una aldea del norte', 'Templos lejos del turismo', 'Playas tranquilas', 'Aprender el idioma tailandés', 'Conocer proyectos solidarios locales'],
     pop_mes: 'Mes y año', pop_mes_ph: 'Marzo 2027',
     pop_personas: 'Personas', pop_personas_ph: '2',
     pop_nombre: 'Nombre', pop_nombre_ph: 'Tu nombre',
@@ -42,7 +42,7 @@
   var EN = {
     pop_titulo: 'Design your trip, your way',
     pop_sub: 'Pick the experiences you\'d like to live and we shape the trip around them. I can travel with you in Thailand or prepare everything so you can explore on your own.',
-    pop_chips: ['Thai Massage classes', 'Meditation retreat', 'Thai cooking', 'Muay Thai', 'Night in a northern village', 'Temples far from tourism', 'Quiet beaches', 'Learn the Thai language', 'Visit community projects with children'],
+    pop_chips: ['Thai Massage classes', 'Meditation retreat', 'Thai cooking', 'Muay Thai', 'Night in a northern village', 'Temples far from tourism', 'Quiet beaches', 'Learn the Thai language', 'Discover local community projects'],
     pop_mes: 'Month & year', pop_mes_ph: 'March 2027',
     pop_personas: 'People', pop_personas_ph: '2',
     pop_nombre: 'Name', pop_nombre_ph: 'Your name',
