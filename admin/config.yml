@@ -273,6 +273,15 @@ collections:
           - { label: 'Experiencia Tailandia · Imagen — texto alternativo: interior del tren nocturno', name: 'exp_alt6', widget: 'string' }
           - { label: 'Experiencia Tailandia · Imagen — texto alternativo: patio de templo en Chiang Mai', name: 'exp_alt7', widget: 'string' }
           - { label: 'Experiencia Tailandia · Imagen — texto alternativo: playa con palmeras y lanchas', name: 'exp_alt8', widget: 'string' }
+          - { label: 'Menú · botón Diseñá tu viaje', name: 'nav_design_cta', widget: 'string' }
+          - { label: 'Diseño y curaduría · título de la sección', name: 'diseno_title', widget: 'string' }
+          - { label: 'Diseño y curaduría · párrafo de apertura', name: 'diseno_intro', widget: 'text' }
+          - { label: 'Diseño y curaduría · modalidad 1: título', name: 'diseno_con_title', widget: 'string' }
+          - { label: 'Diseño y curaduría · modalidad 1: texto', name: 'diseno_con_text', widget: 'text' }
+          - { label: 'Diseño y curaduría · modalidad 2: título', name: 'diseno_sin_title', widget: 'string' }
+          - { label: 'Diseño y curaduría · modalidad 2: texto', name: 'diseno_sin_text', widget: 'text' }
+          - { label: 'Diseño y curaduría · cierre', name: 'diseno_cierre', widget: 'text' }
+          - { label: 'Diseño y curaduría · botón', name: 'diseno_cta', widget: 'string' }
       - name: 'texts_en'
         label: 'Todos los textos — English'
         file: 'messages/en.json'
@@ -445,6 +454,15 @@ collections:
           - { label: 'Interfaz · tema oscuro', name: 'theme_dark', widget: 'string' }
           - { label: 'Interfaz · tema del sistema', name: 'theme_system', widget: 'string' }
           - { label: 'Interfaz · nombre del otro idioma', name: 'lang_switch', widget: 'string' }
+          - { label: 'Menú · botón Diseñá tu viaje', name: 'nav_design_cta', widget: 'string' }
+          - { label: 'Diseño y curaduría · título de la sección', name: 'diseno_title', widget: 'string' }
+          - { label: 'Diseño y curaduría · párrafo de apertura', name: 'diseno_intro', widget: 'text' }
+          - { label: 'Diseño y curaduría · modalidad 1: título', name: 'diseno_con_title', widget: 'string' }
+          - { label: 'Diseño y curaduría · modalidad 1: texto', name: 'diseno_con_text', widget: 'text' }
+          - { label: 'Diseño y curaduría · modalidad 2: título', name: 'diseno_sin_title', widget: 'string' }
+          - { label: 'Diseño y curaduría · modalidad 2: texto', name: 'diseno_sin_text', widget: 'text' }
+          - { label: 'Diseño y curaduría · cierre', name: 'diseno_cierre', widget: 'text' }
+          - { label: 'Diseño y curaduría · botón', name: 'diseno_cta', widget: 'string' }
   - name: 'regalo'
     label: 'Popup y página de regalo / Gift popup & page'
     files:
@@ -489,6 +507,61 @@ collections:
           - { label: 'Página /regalo/ · pie — enlace Instagram', name: 'nav_instagram', widget: 'string' }
           - { label: 'Página /regalo/ · pie — enlace WhatsApp', name: 'nav_whatsapp', widget: 'string' }
           - { label: 'Página /regalo/ · pie — enlace email', name: 'nav_email', widget: 'string' }
+  - name: 'diseno_viaje'
+    label: 'Diseñá tu viaje (sección y popup)'
+    files:
+      - name: 'diseno_es'
+        label: 'Diseñá tu viaje — Español'
+        file: 'static/diseno-viaje-es.json'
+        fields:
+          - { label: 'Popup · título', name: 'pop_titulo', widget: 'string' }
+          - { label: 'Popup · bajada', name: 'pop_sub', widget: 'text' }
+          - { label: 'Popup · experiencias (chips)', name: 'pop_chips', widget: 'list', minimize_collapsed: true }
+          - { label: 'Popup · etiqueta mes y año', name: 'pop_mes', widget: 'string' }
+          - { label: 'Popup · ejemplo mes y año', name: 'pop_mes_ph', widget: 'string' }
+          - { label: 'Popup · etiqueta personas', name: 'pop_personas', widget: 'string' }
+          - { label: 'Popup · ejemplo personas', name: 'pop_personas_ph', widget: 'string' }
+          - { label: 'Popup · etiqueta nombre', name: 'pop_nombre', widget: 'string' }
+          - { label: 'Popup · ejemplo nombre', name: 'pop_nombre_ph', widget: 'string' }
+          - { label: 'Popup · etiqueta correo', name: 'pop_correo', widget: 'string' }
+          - { label: 'Popup · ejemplo correo', name: 'pop_correo_ph', widget: 'string' }
+          - { label: 'Popup · botón enviar', name: 'pop_boton', widget: 'string' }
+          - { label: 'Popup · nota bajo el botón', name: 'pop_nota', widget: 'string' }
+          - { label: 'Popup · frase sobre la foto — línea 1', name: 'pop_frase1', widget: 'string' }
+          - { label: 'Popup · frase sobre la foto — línea 2', name: 'pop_frase2', widget: 'string' }
+          - { label: 'Popup · enviado: título', name: 'pop_ok_titulo', widget: 'string' }
+          - { label: 'Popup · enviado: texto', name: 'pop_ok_texto', widget: 'text' }
+          - { label: 'Popup · error: texto', name: 'pop_error', widget: 'text' }
+          - { label: 'Popup · error: botón WhatsApp', name: 'pop_error_boton', widget: 'string' }
+          - { label: 'Popup · cerrar (accesible)', name: 'pop_cerrar', widget: 'string' }
+          - { label: 'Popup · foto — texto alternativo', name: 'alt_foto', widget: 'text' }
+          - { label: 'Popup · descripción accesible del cuadro', name: 'aria_popup', widget: 'string' }
+      - name: 'diseno_en'
+        label: 'Diseñá tu viaje — English'
+        file: 'static/diseno-viaje-en.json'
+        fields:
+          - { label: 'Popup · título', name: 'pop_titulo', widget: 'string' }
+          - { label: 'Popup · bajada', name: 'pop_sub', widget: 'text' }
+          - { label: 'Popup · experiencias (chips)', name: 'pop_chips', widget: 'list', minimize_collapsed: true }
+          - { label: 'Popup · etiqueta mes y año', name: 'pop_mes', widget: 'string' }
+          - { label: 'Popup · ejemplo mes y año', name: 'pop_mes_ph', widget: 'string' }
+          - { label: 'Popup · etiqueta personas', name: 'pop_personas', widget: 'string' }
+          - { label: 'Popup · ejemplo personas', name: 'pop_personas_ph', widget: 'string' }
+          - { label: 'Popup · etiqueta nombre', name: 'pop_nombre', widget: 'string' }
+          - { label: 'Popup · ejemplo nombre', name: 'pop_nombre_ph', widget: 'string' }
+          - { label: 'Popup · etiqueta correo', name: 'pop_correo', widget: 'string' }
+          - { label: 'Popup · ejemplo correo', name: 'pop_correo_ph', widget: 'string' }
+          - { label: 'Popup · botón enviar', name: 'pop_boton', widget: 'string' }
+          - { label: 'Popup · nota bajo el botón', name: 'pop_nota', widget: 'string' }
+          - { label: 'Popup · frase sobre la foto — línea 1', name: 'pop_frase1', widget: 'string' }
+          - { label: 'Popup · frase sobre la foto — línea 2', name: 'pop_frase2', widget: 'string' }
+          - { label: 'Popup · enviado: título', name: 'pop_ok_titulo', widget: 'string' }
+          - { label: 'Popup · enviado: texto', name: 'pop_ok_texto', widget: 'text' }
+          - { label: 'Popup · error: texto', name: 'pop_error', widget: 'text' }
+          - { label: 'Popup · error: botón WhatsApp', name: 'pop_error_boton', widget: 'string' }
+          - { label: 'Popup · cerrar (accesible)', name: 'pop_cerrar', widget: 'string' }
+          - { label: 'Popup · foto — texto alternativo', name: 'alt_foto', widget: 'text' }
+          - { label: 'Popup · descripción accesible del cuadro', name: 'aria_popup', widget: 'string' }
   - name: about
     label: "Sobre Mí / About"
     i18n: true

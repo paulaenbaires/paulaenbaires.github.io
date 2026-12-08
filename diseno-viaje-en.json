@@ -1,0 +1,33 @@
+{
+  "pop_titulo": "Design your trip, your way",
+  "pop_sub": "Pick the experiences that call you and we shape the trip around them, with my company in Thailand.",
+  "pop_chips": [
+    "Thai Massage class",
+    "Meditation retreat",
+    "Thai cooking",
+    "Muay Thai",
+    "Night in a northern village",
+    "Temples far from tourism",
+    "Quiet beaches"
+  ],
+  "pop_mes": "Month & year",
+  "pop_mes_ph": "March 2027",
+  "pop_personas": "People",
+  "pop_personas_ph": "2",
+  "pop_nombre": "Name",
+  "pop_nombre_ph": "Your name",
+  "pop_correo": "Email",
+  "pop_correo_ph": "you@mail.com",
+  "pop_boton": "Design my trip",
+  "pop_enviando": "Sending…",
+  "pop_nota": "I'll write to you personally to shape it together.",
+  "pop_frase1": "We don't sell packages.",
+  "pop_frase2": "We build an experience made for you.",
+  "pop_ok_titulo": "Done!",
+  "pop_ok_texto": "I'll write to you personally to start talking about your trip.",
+  "pop_error": "We couldn't send it from here. Write to me on WhatsApp and we'll shape it together.",
+  "pop_error_boton": "Open WhatsApp",
+  "pop_cerrar": "Close",
+  "alt_foto": "Giant golden Buddha by a Bangkok canal at dusk",
+  "aria_popup": "Form: design your tailor-made trip"
+}
