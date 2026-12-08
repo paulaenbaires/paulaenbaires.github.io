@@ -269,6 +269,10 @@ collections:
           - { label: 'Experiencia Tailandia · Experiencia 6 — texto', name: 'exp_x6_text', widget: 'string' }
           - { label: 'Experiencia Tailandia · Experiencia 6 — foto', name: 'exp_x6_img', widget: 'image' }
           - { label: 'Experiencia Tailandia · Experiencia 6 — texto alternativo de la foto', name: 'exp_x6_alt', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 7 — nombre', name: 'exp_x7_name', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 7 — texto', name: 'exp_x7_text', widget: 'string' }
+          - { label: 'Experiencia Tailandia · Experiencia 7 — foto', name: 'exp_x7_img', widget: 'image' }
+          - { label: 'Experiencia Tailandia · Experiencia 7 — texto alternativo de la foto', name: 'exp_x7_alt', widget: 'string' }
           - { label: 'Experiencia Tailandia · Para tener en cuenta — título', name: 'exp_nota_title', widget: 'string' }
           - { label: 'Experiencia Tailandia · Para tener en cuenta — punto 1', name: 'exp_nota_1', widget: 'text' }
           - { label: 'Experiencia Tailandia · Para tener en cuenta — punto 2', name: 'exp_nota_2', widget: 'string' }
