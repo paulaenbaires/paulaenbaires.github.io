@@ -50,6 +50,10 @@
   if (PATHS.indexOf(location.pathname.replace(/\/+$/, '') || '/') === -1 &&
       PATHS.indexOf(location.pathname) === -1) return;
 
+  var SS_KEY = 'tth_popup_cuentos_visita';
+  try {
+    if (sessionStorage.getItem(SS_KEY) === '1') return;   // ya lo cerro en esta visita
+  } catch (e) { /* sin sessionStorage */ }
   try {
     var closed = localStorage.getItem(LS_KEY);
     if (closed && (Date.now() - Number(closed)) < SUPPRESS_DAYS * 864e5) return;
@@ -70,11 +74,18 @@
       '@keyframes tth-fade{from{opacity:0}to{opacity:1}}',
       '.tth-card{position:relative;background:#fbf3e2;border:2px solid #a67c2e;outline:1px solid #c9a44a;',
       'outline-offset:5px;border-radius:6px;max-width:740px;width:100%;max-height:92vh;max-height:92dvh;',
-      'overflow-y:auto;box-shadow:0 30px 80px rgba(0,0,0,.45);padding:38px 40px 30px;',
-      'display:grid;grid-template-columns:235px 1fr;gap:30px;align-items:center;color:#2b2320}',
-      '.tth-x{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;border:none;',
-      'background:#571c26;color:#fbf3e2;font-size:19px;line-height:1;cursor:pointer;z-index:3;',
-      'font-family:inherit}',
+      'overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);',
+      'display:flex;flex-direction:column;color:#2b2320}',
+      '.tth-inner{position:relative;z-index:1;display:grid;grid-template-columns:235px 1fr;gap:30px;',
+      'align-items:center;padding:38px 40px 30px;overflow-y:auto;-webkit-overflow-scrolling:touch;',
+      'overscroll-behavior:contain}',
+      '.tth-x{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:none;',
+      'background:#571c26;color:#fbf3e2;font-size:20px;line-height:1;cursor:pointer;z-index:7;',
+      'font-family:inherit;box-shadow:0 4px 12px rgba(0,0,0,.35)}',
+      '.tth-cerrar{display:block;width:100%;margin-top:14px;padding:12px 16px;border:1.5px solid #a67c2e;',
+      'border-radius:4px;background:#fbf3e2;color:#571c26;font-family:inherit;font-size:.9rem;font-weight:700;',
+      'letter-spacing:.03em;cursor:pointer}',
+      '.tth-cerrar:hover{background:#f3e7d2}',
       '.tth-x:hover{background:#b4502e}',
       '.tth-esq{position:absolute;width:74px;height:74px;pointer-events:none;opacity:.9;z-index:1}',
       '.tth-esq.tl{top:4px;left:4px}.tth-esq.tr{top:4px;right:4px;transform:scaleX(-1)}',
@@ -102,9 +113,10 @@
       'letter-spacing:.04em;color:#fbf3e2;background:#b4502e;border:none;border-radius:3px;',
       'cursor:not-allowed;opacity:.85}',
       '@media (max-width:640px){',
-      '#tth-popup-overlay{padding:10px}',
-      '.tth-card{grid-template-columns:1fr;padding:46px 20px 24px;gap:20px;text-align:center;',
-      'max-height:94vh;max-height:94dvh}',
+      '#tth-popup-overlay{padding:8px}',
+      '.tth-card{max-height:94vh;max-height:94dvh}',
+      '.tth-inner{grid-template-columns:1fr;padding:56px 18px 22px;gap:18px;text-align:center}',
+      '.tth-x{width:46px;height:46px;top:6px;right:6px;font-size:21px}',
       '.tth-portada{max-width:200px;margin:0 auto}',
       '.tth-form{flex-direction:column}',
       '.tth-form input,.tth-form button{width:100%;flex:0 0 auto}',
@@ -122,6 +134,7 @@
     overlay.innerHTML =
       '<div class="tth-card">' +
         '<button class="tth-x" type="button" aria-label="' + esc(TEXTOS.cerrar) + '">✕</button>' +
+        '<div class="tth-inner">' +
         '<img class="tth-esq tl" src="https://lh3.googleusercontent.com/d/1XovJfHuBgY3KZa-2Xq0othFak1fr6O2W" alt="" aria-hidden="true">' +
         '<img class="tth-esq tr" src="https://lh3.googleusercontent.com/d/1XovJfHuBgY3KZa-2Xq0othFak1fr6O2W" alt="" aria-hidden="true">' +
         '<div class="tth-portada">' +
@@ -142,13 +155,18 @@
           '<p class="tth-nota">' + esc(TEXTOS.nota) + '</p>' +
           '<a class="tth-link" href="/regalo/">' + esc(TEXTOS.link) + '</a>' +
           '<img class="tth-banda" src="https://lh3.googleusercontent.com/d/1yGw1wFY-g9iy9XgMnHG9CZ8Q8PaIXdfe" alt="" aria-hidden="true">' +
+          '<button class="tth-cerrar" type="button">' + esc(TEXTOS.cerrar) + '</button>' +
+        '</div>' +
         '</div>' +
       '</div>';
 
     document.body.appendChild(overlay);
 
+    var closedThisVisit = false;
     function close() {
+      closedThisVisit = true;
       try { localStorage.setItem(LS_KEY, String(Date.now())); } catch (e) {}
+      try { sessionStorage.setItem(SS_KEY, '1'); } catch (e) {}
       overlay.remove();
       css.remove();
       document.removeEventListener('keydown', onKey);
@@ -157,6 +175,9 @@
 
     overlay.addEventListener('click', function (ev) { if (ev.target === overlay) close(); });
     overlay.querySelector('.tth-x').addEventListener('click', close);
+    var btnCerrar = overlay.querySelector('.tth-cerrar');
+    if (btnCerrar) btnCerrar.addEventListener('click', close);
     document.addEventListener('keydown', onKey);
   }
 })();
+
