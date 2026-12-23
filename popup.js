@@ -183,8 +183,8 @@ var POPUP = 'cursos'; // 'cursos' | 'libros'
           '<p class="tth-titulo">Curso de Iniciación<span>al Masaje Tailandés</span></p>' +
           '<p class="tth-texto">Dos días completos, 14 horas y grupo chico. No hace falta experiencia previa.</p>' +
           '<div class="tth-fechas">' +
-            '<div class="tth-fecha"><b>Montevideo</b><span>13 y 14 de febrero</span></div>' +
-            '<div class="tth-fecha"><b>Buenos Aires</b><span>20 y 21 de febrero</span></div>' +
+            '<div class="tth-fecha"><b>Montevideo</b><span>13 y 14 de febrero de 2027</span></div>' +
+            '<div class="tth-fecha"><b>Buenos Aires</b><span>20 y 21 de febrero de 2027</span></div>' +
           '</div>' +
           '<a class="tth-cta" href="/curso-masaje-tailandes">Ver el curso</a>' +
           '<a class="tth-secundario" href="/regalo/">Descargar los libros de regalo →</a>' +
