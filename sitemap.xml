@@ -24,4 +24,59 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://tailandiaentusmanos.com/viaje-de-formacion</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailandiaentusmanos.com/viaje-de-formacion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailandiaentusmanos.com/en/viaje-de-formacion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailandiaentusmanos.com/viaje-de-formacion"/>
+  </url>
+  <url>
+    <loc>https://tailandiaentusmanos.com/en/viaje-de-formacion</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailandiaentusmanos.com/viaje-de-formacion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailandiaentusmanos.com/en/viaje-de-formacion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailandiaentusmanos.com/viaje-de-formacion"/>
+  </url>
+  <url>
+    <loc>https://tailandiaentusmanos.com/experimenta-tailandia</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailandiaentusmanos.com/experimenta-tailandia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailandiaentusmanos.com/en/experimenta-tailandia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailandiaentusmanos.com/experimenta-tailandia"/>
+  </url>
+  <url>
+    <loc>https://tailandiaentusmanos.com/en/experimenta-tailandia</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailandiaentusmanos.com/experimenta-tailandia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailandiaentusmanos.com/en/experimenta-tailandia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailandiaentusmanos.com/experimenta-tailandia"/>
+  </url>
+  <url>
+    <loc>https://tailandiaentusmanos.com/diseno-y-curaduria</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailandiaentusmanos.com/diseno-y-curaduria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailandiaentusmanos.com/en/diseno-y-curaduria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailandiaentusmanos.com/diseno-y-curaduria"/>
+  </url>
+  <url>
+    <loc>https://tailandiaentusmanos.com/en/diseno-y-curaduria</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailandiaentusmanos.com/diseno-y-curaduria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailandiaentusmanos.com/en/diseno-y-curaduria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailandiaentusmanos.com/diseno-y-curaduria"/>
+  </url>
 </urlset>
+
