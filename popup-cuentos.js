@@ -68,25 +68,24 @@
 
     var css = document.createElement('style');
     css.textContent = [
+      /* un solo contenedor que scrollea: el overlay. La tarjeta crece y no tiene scroll propio */
       '#tth-popup-overlay{position:fixed;inset:0;z-index:99999;background:rgba(61,18,27,.72);',
-      'backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;',
-      'padding:18px;animation:tth-fade .35s ease;font-family:Raleway,sans-serif}',
+      'backdrop-filter:blur(3px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;',
+      'padding:14px 8px 24px;animation:tth-fade .35s ease;font-family:Raleway,sans-serif}',
       '@keyframes tth-fade{from{opacity:0}to{opacity:1}}',
       '.tth-card{position:relative;background:#fbf3e2;border:2px solid #a67c2e;outline:1px solid #c9a44a;',
-      'outline-offset:5px;border-radius:6px;max-width:740px;width:100%;max-height:92vh;max-height:92dvh;',
-      'overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);',
-      'display:flex;flex-direction:column;color:#2b2320}',
-      '.tth-inner{position:relative;z-index:1;display:grid;grid-template-columns:235px 1fr;gap:30px;',
-      'align-items:center;padding:38px 40px 30px;overflow-y:auto;-webkit-overflow-scrolling:touch;',
-      'overscroll-behavior:contain}',
-      '.tth-x{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:none;',
-      'background:#571c26;color:#fbf3e2;font-size:20px;line-height:1;cursor:pointer;z-index:7;',
-      'font-family:inherit;box-shadow:0 4px 12px rgba(0,0,0,.35)}',
-      '.tth-cerrar{display:block;width:100%;margin-top:14px;padding:12px 16px;border:1.5px solid #a67c2e;',
-      'border-radius:4px;background:#fbf3e2;color:#571c26;font-family:inherit;font-size:.9rem;font-weight:700;',
+      'outline-offset:5px;border-radius:6px;max-width:740px;width:100%;margin:0 auto;',
+      'box-shadow:0 30px 80px rgba(0,0,0,.45);padding:38px 40px 30px;',
+      'display:grid;grid-template-columns:235px 1fr;gap:30px;align-items:center;color:#2b2320}',
+      /* la cruz queda fija a la pantalla, fuera del area que scrollea */
+      '.tth-x{position:fixed;top:10px;right:10px;width:46px;height:46px;border-radius:50%;border:none;',
+      'background:#571c26;color:#fbf3e2;font-size:21px;line-height:1;cursor:pointer;z-index:100001;',
+      'font-family:inherit;box-shadow:0 4px 12px rgba(0,0,0,.4)}',
+      '.tth-x:hover{background:#b4502e}',
+      '.tth-cerrar{display:block;width:100%;margin-top:14px;padding:13px 16px;border:1.5px solid #a67c2e;',
+      'border-radius:4px;background:#fbf3e2;color:#571c26;font-family:inherit;font-size:.92rem;font-weight:700;',
       'letter-spacing:.03em;cursor:pointer}',
       '.tth-cerrar:hover{background:#f3e7d2}',
-      '.tth-x:hover{background:#b4502e}',
       '.tth-esq{position:absolute;width:74px;height:74px;pointer-events:none;opacity:.9;z-index:1}',
       '.tth-esq.tl{top:4px;left:4px}.tth-esq.tr{top:4px;right:4px;transform:scaleX(-1)}',
       '.tth-portada{background:#571c26;padding:9px;border-radius:5px;box-shadow:0 12px 30px rgba(61,18,27,.35);',
@@ -105,7 +104,6 @@
       '.tth-banda{display:block;width:100%;height:14px;object-fit:cover;margin-top:18px;border-radius:2px;opacity:.95}',
       '.tth-nota{font-size:.8rem;color:#6b5c4d;margin-top:10px}',
       '.tth-link{display:inline-block;margin-top:8px;font-size:.85rem;color:#a67c2e}',
-      /* ---- zona Brevo ---- */
       '.tth-form{display:flex;gap:10px;flex-wrap:wrap}',
       '.tth-form input{flex:1 1 160px;padding:11px 14px;font-size:.95rem;font-family:inherit;',
       'border:1.5px solid #a67c2e;border-radius:3px;background:#fdfaf2;color:#9c8f7c}',
@@ -113,10 +111,8 @@
       'letter-spacing:.04em;color:#fbf3e2;background:#b4502e;border:none;border-radius:3px;',
       'cursor:not-allowed;opacity:.85}',
       '@media (max-width:640px){',
-      '#tth-popup-overlay{padding:8px}',
-      '.tth-card{max-height:94vh;max-height:94dvh}',
-      '.tth-inner{grid-template-columns:1fr;padding:56px 18px 22px;gap:18px;text-align:center}',
-      '.tth-x{width:46px;height:46px;top:6px;right:6px;font-size:21px}',
+      '#tth-popup-overlay{padding:10px 8px 20px}',
+      '.tth-card{grid-template-columns:1fr;padding:58px 18px 24px;gap:18px;text-align:center}',
       '.tth-portada{max-width:200px;margin:0 auto}',
       '.tth-form{flex-direction:column}',
       '.tth-form input,.tth-form button{width:100%;flex:0 0 auto}',
@@ -134,7 +130,6 @@
     overlay.innerHTML =
       '<div class="tth-card">' +
         '<button class="tth-x" type="button" aria-label="' + esc(TEXTOS.cerrar) + '">✕</button>' +
-        '<div class="tth-inner">' +
         '<img class="tth-esq tl" src="https://lh3.googleusercontent.com/d/1XovJfHuBgY3KZa-2Xq0othFak1fr6O2W" alt="" aria-hidden="true">' +
         '<img class="tth-esq tr" src="https://lh3.googleusercontent.com/d/1XovJfHuBgY3KZa-2Xq0othFak1fr6O2W" alt="" aria-hidden="true">' +
         '<div class="tth-portada">' +
@@ -149,14 +144,13 @@
           '<p class="tth-texto">' + esc(TEXTOS.texto) + '</p>' +
           '<div class="tth-brevo-slot">' +
             '<!-- BREVO-EMBED-START: formulario Brevo embebido (misma lista que /regalo/, cableado 16/11) -->' +
-            '<iframe width="540" height="430" src="https://24d5549d.sibforms.com/v2/serve/MUIFAA6Cn7WyrX6IFT7p5G1cCSD5iKUS2fxEsDl9lvw4xDzo29jmp3mY_0Hu_UlGy0rW7JAr5z2Pxt92-1P1y1rGMrHRA7W33PYt7qnshXJNZaulVRuGIEygw5AtAf7Y2Gfx7g2a4cpnP_mqFNWEvmoQPNkF47RSH4kdGh7zp8r7dobB75DtfrSJgK0viStl9UE3t38F-dvZlgysCQ==" frameborder="0" scrolling="auto" allowfullscreen style="display:block;margin:0;max-width:100%;width:100%;border:0"></iframe>' +
+            '<iframe width="540" height="480" src="https://24d5549d.sibforms.com/v2/serve/MUIFAA6Cn7WyrX6IFT7p5G1cCSD5iKUS2fxEsDl9lvw4xDzo29jmp3mY_0Hu_UlGy0rW7JAr5z2Pxt92-1P1y1rGMrHRA7W33PYt7qnshXJNZaulVRuGIEygw5AtAf7Y2Gfx7g2a4cpnP_mqFNWEvmoQPNkF47RSH4kdGh7zp8r7dobB75DtfrSJgK0viStl9UE3t38F-dvZlgysCQ==" frameborder="0" scrolling="auto" allowfullscreen style="display:block;margin:0;max-width:100%;width:100%;border:0"></iframe>' +
             '<!-- BREVO-EMBED-END -->' +
           '</div>' +
           '<p class="tth-nota">' + esc(TEXTOS.nota) + '</p>' +
           '<a class="tth-link" href="/regalo/">' + esc(TEXTOS.link) + '</a>' +
           '<img class="tth-banda" src="https://lh3.googleusercontent.com/d/1yGw1wFY-g9iy9XgMnHG9CZ8Q8PaIXdfe" alt="" aria-hidden="true">' +
           '<button class="tth-cerrar" type="button">' + esc(TEXTOS.cerrar) + '</button>' +
-        '</div>' +
         '</div>' +
       '</div>';
 
