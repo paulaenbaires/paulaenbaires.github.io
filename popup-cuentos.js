@@ -129,7 +129,6 @@
 
     overlay.innerHTML =
       '<div class="tth-card">' +
-        '<button class="tth-x" type="button" aria-label="' + esc(TEXTOS.cerrar) + '">✕</button>' +
         '<img class="tth-esq tl" src="https://lh3.googleusercontent.com/d/1XovJfHuBgY3KZa-2Xq0othFak1fr6O2W" alt="" aria-hidden="true">' +
         '<img class="tth-esq tr" src="https://lh3.googleusercontent.com/d/1XovJfHuBgY3KZa-2Xq0othFak1fr6O2W" alt="" aria-hidden="true">' +
         '<div class="tth-portada">' +
@@ -156,19 +155,29 @@
 
     document.body.appendChild(overlay);
 
+    // La cruz va colgada del body, por encima del overlay: asi queda fija a la pantalla
+    // aunque la tarjeta scrollee (el backdrop-filter del overlay ancla los fixed a el).
+    var xBtn = document.createElement('button');
+    xBtn.className = 'tth-x';
+    xBtn.type = 'button';
+    xBtn.setAttribute('aria-label', TEXTOS.cerrar);
+    xBtn.textContent = '✕';
+    document.body.appendChild(xBtn);
+
     var closedThisVisit = false;
     function close() {
       closedThisVisit = true;
       try { localStorage.setItem(LS_KEY, String(Date.now())); } catch (e) {}
       try { sessionStorage.setItem(SS_KEY, '1'); } catch (e) {}
       overlay.remove();
+      if (xBtn && xBtn.parentNode) xBtn.parentNode.removeChild(xBtn);
       css.remove();
       document.removeEventListener('keydown', onKey);
     }
     function onKey(ev) { if (ev.key === 'Escape') close(); }
 
     overlay.addEventListener('click', function (ev) { if (ev.target === overlay) close(); });
-    overlay.querySelector('.tth-x').addEventListener('click', close);
+    xBtn.addEventListener('click', close);
     var btnCerrar = overlay.querySelector('.tth-cerrar');
     if (btnCerrar) btnCerrar.addEventListener('click', close);
     document.addEventListener('keydown', onKey);
