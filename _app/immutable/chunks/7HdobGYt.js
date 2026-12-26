@@ -3,13 +3,13 @@ creator of “Tailandia en tus Manos”.
 
 My path in body therapies began in Buenos Aires, Argentina, where I trained as a therapist in Zen Shiatsu and Thai Massage. That journey led me to make my first trip to Thailand, where a fascinating world truly opened up for me.
 
-I discovered not only the teaching of the great masters, but also their culture, their landscapes and the incredible warmth of the Thai people, which touched me very closely.
-
 Since 2019 I have travelled to Chiang Mai, Thailand, several times to go deeper into different Thai Massage techniques, including those of the Lanna tradition, with teachers from different schools and lineages, among them Arjan Jack Chaiya, Suriyan Punyafoo, Sinchai Sukprasert, Pichest Boonthumme, Timmy Kaossaard, Joe Khumlee and Ajarn Somphong.
+
+I discovered not only the teaching of the great masters, but also their culture, their landscapes and the incredible warmth of the Thai people, which touched me very closely.
 
 That encounter awakened in me a deep sense of belonging, respect, admiration and gratitude.
 
-From that transformative experience I create, design and put into practice “Tailandia en tus Manos”.`,certification:`International Certification issued by Ong's School Thai Massage, Chiang Mai, Thailand.`,experience:`Trainer, therapist, and travel guide to Thailand with extensive experience in teaching and practicing traditional Thai massage.`,defines_me:`A passion for Thai culture and holistic well-being. My mission is to bring the ancient wisdom of Thai massage closer to those seeking a path of connection with body and spirit.`,beyond:`Beyond massage, I offer a complete experience that includes certified training, cultural immersion trips, and personalized accompaniment in Thailand.`,photo:``},{title:i,who_i_am:ee,certification:te,experience:ne,defines_me:re,beyond:ie,photo:ae}=r;function oe(e){}var se=e({default:()=>o,metadata:()=>a}),a={title:`Sobre Mí`,who_i_am:`Soy Paula Gasparini,
+From that transformative experience —and after several study and discovery trips— I create, design and put into practice “Tailandia en tus Manos”.`,certification:`International Certification issued by Ong's School Thai Massage, Chiang Mai, Thailand.`,experience:`Trainer, therapist, and travel guide to Thailand with extensive experience in teaching and practicing traditional Thai massage.`,defines_me:`A passion for Thai culture and holistic well-being. My mission is to bring the ancient wisdom of Thai massage closer to those seeking a path of connection with body and spirit.`,beyond:`Beyond massage, I offer a complete experience that includes certified training, cultural immersion trips, and personalized accompaniment in Thailand.`,photo:``},{title:i,who_i_am:ee,certification:te,experience:ne,defines_me:re,beyond:ie,photo:ae}=r;function oe(e){}var se=e({default:()=>o,metadata:()=>a}),a={title:`Sobre Mí`,who_i_am:`Soy Paula Gasparini,
 creadora de “Tailandia en tus Manos”.
 
 Mi camino en las terapias corporales comenzó en Buenos Aires, Argentina, formándome como terapeuta en Zen Shiatsu y Masaje Tailandés. Ese recorrido me llevó a realizar mi primer viaje a Tailandia, donde realmente se abrió un mundo fascinante para mí.
