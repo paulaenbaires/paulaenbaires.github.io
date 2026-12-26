@@ -3,9 +3,9 @@ creator of “Tailandia en tus Manos”.
 
 My path in body therapies began in Buenos Aires, Argentina, where I trained as a therapist in Zen Shiatsu and Thai Massage. That journey led me to make my first trip to Thailand, where a fascinating world truly opened up for me.
 
-I discovered not only the teaching of the great masters, but also their culture, their landscapes and the incredible warmth of the Thai people, which touched me very closely.
-
 Since 2019 I have travelled to Chiang Mai, Thailand, several times to go deeper into different Thai Massage techniques, including those of the Lanna tradition, with teachers from different schools and lineages, among them Arjan Jack Chaiya, Suriyan Punyafoo, Sinchai Sukprasert, Pichest Boonthumme, Timmy Kaossaard, Joe Khumlee and Ajarn Somphong.
+
+I discovered not only the teaching of the great masters, but also their culture, their landscapes and the incredible warmth of the Thai people, which touched me very closely.
 
 That encounter awakened in me a deep sense of belonging, respect, admiration and gratitude.
 
@@ -13,6 +13,8 @@ From that transformative experience —and after several study and discovery tri
 creadora de “Tailandia en tus Manos”.
 
 Mi camino en las terapias corporales comenzó en Buenos Aires, Argentina, formándome como terapeuta en Zen Shiatsu y Masaje Tailandés. Ese recorrido me llevó a realizar mi primer viaje a Tailandia, donde realmente se abrió un mundo fascinante para mí.
+
+Desde 2019 viajé varias veces a Chiang Mai, Tailandia, para profundizar en diferentes técnicas del Masaje Tailandés, incluidas las técnicas de la tradición Lanna, con maestros de distintas escuelas y linajes, entre ellos Arjan Jack Chaiya, Suriyan Punyafoo, Sinchai Sukprasert, Pichest Boonthumme, Timmy Kaossaard, Joe Khumlee y Ajarn Somphong.
 
 Descubrí no solo la enseñanza de los grandes maestros, sino también su cultura, sus paisajes y la increíble calidez del pueblo tailandés, que me tocó muy de cerca.
 
