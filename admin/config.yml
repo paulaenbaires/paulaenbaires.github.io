@@ -602,6 +602,7 @@ collections:
           - { label: "Certification", name: "certification", widget: "markdown", i18n: true }
           - { label: "Experience", name: "experience", widget: "markdown", i18n: true }
           - { label: "What Defines Me", name: "defines_me", widget: "markdown", i18n: true }
+          - { label: "What Thailand Gave Me / Lo que me dio Tailandia", name: "thailand_gave_me", widget: "markdown", i18n: true, required: false }
           - { label: "Beyond Thai Massage", name: "beyond", widget: "markdown", i18n: true }
           - { label: "Photo", name: "photo", widget: "image", required: false, i18n: duplicate }
 
@@ -688,4 +689,5 @@ collections:
           - { label: "Instagram URL", name: "instagram", widget: "string" }
           - { label: "Facebook URL", name: "facebook", widget: "string" }
           - { label: "Email", name: "email", widget: "string" }
+
 
