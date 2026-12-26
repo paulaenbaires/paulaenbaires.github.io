@@ -1,0 +1,1 @@
+import{n as e}from"./3_xPd5o8.js";var t=()=>`Quiero ser parte`,n=()=>`I want to join`,r=((r={},i={})=>(i.locale??e())===`en`?n(r):t(r));export{r as t};
