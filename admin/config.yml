@@ -33,6 +33,7 @@ collections:
           - { label: 'Viaje de formación · Portada — dato: grupo', name: 'travel_fact_group', widget: 'string' }
           - { label: 'Viaje de formación · Portada — dato: formación', name: 'travel_fact_training', widget: 'string' }
           - { label: 'Viaje de formación · Portada — presentación del viaje', name: 'travel_pitch', widget: 'text' }
+          - { label: 'Viaje de formación · Portada — eslogan de cierre', name: 'travel_pitch_slogan', widget: 'string' }
           - { label: 'Viaje de formación · Itinerario — paso 1: título', name: 'travel_step1_title', widget: 'string' }
           - { label: 'Viaje de formación · Itinerario — paso 1: texto', name: 'travel_step1_text', widget: 'string' }
           - { label: 'Viaje de formación · Itinerario — paso 2: título', name: 'travel_step2_title', widget: 'string' }
@@ -273,16 +274,16 @@ collections:
           - { label: 'Experimenta Tailandia · Experiencia 7 — texto', name: 'exp_x7_text', widget: 'string' }
           - { label: 'Experimenta Tailandia · Experiencia 7 — foto', name: 'exp_x7_img', widget: 'image' }
           - { label: 'Experimenta Tailandia · Experiencia 7 — texto alternativo de la foto', name: 'exp_x7_alt', widget: 'string' }
-          - { label: 'Experimenta Tailandia · Experiencia 8 — nombre', name: 'exp_x8_name', widget: 'string' }
-          - { label: 'Experimenta Tailandia · Experiencia 8 — texto', name: 'exp_x8_text', widget: 'string' }
-          - { label: 'Experimenta Tailandia · Experiencia 8 — foto', name: 'exp_x8_img', widget: 'image' }
-          - { label: 'Experimenta Tailandia · Experiencia 8 — texto alternativo de la foto', name: 'exp_x8_alt', widget: 'string' }
-          - { label: 'Experimenta Tailandia · Para tener en cuenta — título', name: 'exp_nota_title', widget: 'string' }
-          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 1', name: 'exp_nota_1', widget: 'text' }
-          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 2', name: 'exp_nota_2', widget: 'string' }
-          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 3', name: 'exp_nota_3', widget: 'text' }
-          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 4', name: 'exp_nota_4', widget: 'string' }
-          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 5', name: 'exp_nota_5', widget: 'text' }
+          - { label: 'Experimenta Tailandia · Experiencia 8 — nombre', name: 'exp_x8_name', widget: 'string', required: false }
+          - { label: 'Experimenta Tailandia · Experiencia 8 — texto', name: 'exp_x8_text', widget: 'string', required: false }
+          - { label: 'Experimenta Tailandia · Experiencia 8 — foto', name: 'exp_x8_img', widget: 'image', required: false }
+          - { label: 'Experimenta Tailandia · Experiencia 8 — texto alternativo de la foto', name: 'exp_x8_alt', widget: 'string', required: false }
+          - { label: 'Experimenta Tailandia · Para tener en cuenta — título', name: 'exp_nota_title', widget: 'string', required: false }
+          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 1', name: 'exp_nota_1', widget: 'text', required: false }
+          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 2', name: 'exp_nota_2', widget: 'string', required: false }
+          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 3', name: 'exp_nota_3', widget: 'text', required: false }
+          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 4', name: 'exp_nota_4', widget: 'string', required: false }
+          - { label: 'Experimenta Tailandia · Para tener en cuenta — punto 5', name: 'exp_nota_5', widget: 'text', required: false }
           - { label: 'Experimenta Tailandia · Cierre — título "¿Te sumás?"', name: 'exp_cierre_title', widget: 'string' }
           - { label: 'Experimenta Tailandia · Cierre — texto', name: 'exp_cierre_text', widget: 'text' }
           - { label: 'Experimenta Tailandia · Imagen — texto alternativo: Bangkok (templo y lancha)', name: 'exp_alt1', widget: 'string' }
@@ -317,6 +318,7 @@ collections:
           - { label: 'Viaje de formación · Portada — dato: grupo', name: 'travel_fact_group', widget: 'string' }
           - { label: 'Viaje de formación · Portada — dato: formación', name: 'travel_fact_training', widget: 'string' }
           - { label: 'Viaje de formación · Portada — presentación del viaje', name: 'travel_pitch', widget: 'text' }
+          - { label: 'Viaje de formación · Portada — eslogan de cierre', name: 'travel_pitch_slogan', widget: 'string' }
           - { label: 'Viaje de formación · Itinerario — paso 1: título', name: 'travel_step1_title', widget: 'string' }
           - { label: 'Viaje de formación · Itinerario — paso 1: texto', name: 'travel_step1_text', widget: 'string' }
           - { label: 'Viaje de formación · Itinerario — paso 2: título', name: 'travel_step2_title', widget: 'string' }
@@ -689,5 +691,6 @@ collections:
           - { label: "Instagram URL", name: "instagram", widget: "string" }
           - { label: "Facebook URL", name: "facebook", widget: "string" }
           - { label: "Email", name: "email", widget: "string" }
+
 
 
