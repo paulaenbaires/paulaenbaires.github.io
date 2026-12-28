@@ -186,7 +186,10 @@ var POPUP = 'cursos'; // 'cursos' | 'libros'
             '<div class="tth-fecha"><b>Montevideo</b><span>13 y 14 de febrero de 2027</span></div>' +
             '<div class="tth-fecha"><b>Buenos Aires</b><span>20 y 21 de febrero de 2027</span></div>' +
           '</div>' +
-          '<a class="tth-cta" href="/curso-masaje-tailandes">Ver el curso</a>' +
+          '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:18px">' +
+            '<a class="tth-cta" style="flex:1;margin-top:0" href="/curso-masaje-tailandes-montevideo">Curso en Montevideo</a>' +
+            '<a class="tth-cta" style="flex:1;margin-top:0" href="/curso-masaje-tailandes-buenos-aires">Curso en Buenos Aires</a>' +
+          '</div>' +
           '<a class="tth-secundario" href="/regalo/">Descargar los libros de regalo →</a>' +
           '<button class="tth-cerrar" type="button">Cerrar</button>' +
         '</div>',
