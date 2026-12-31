@@ -1,4 +1,4 @@
-import{bt as e}from"./B2GIayAL.js";import{n as t}from"./3_xPd5o8.js";import"./xihTtKlq.js";var n=e({default:()=>a,metadata:()=>r}),r={title:`About Me`,who_i_am:`I'm Paula Gasparini,
+import{yt as e}from"./DLScVezc.js";import{n as t}from"./3_xPd5o8.js";import"./xihTtKlq.js";var n=e({default:()=>a,metadata:()=>r}),r={title:`About Me`,who_i_am:`I'm Paula Gasparini,
 creator of “Tailandia en tus Manos”.
 
 My path in body therapies began in Buenos Aires, Argentina, where I trained as a therapist in Zen Shiatsu and Thai Massage. That journey led me to make my first trip to Thailand, where a fascinating world truly opened up for me.
